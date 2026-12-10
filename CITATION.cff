@@ -1,10 +1,58 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
-authors:
-  - family-names: "Ahmed, Dobson, Mole, Yudianto, Sardar, Colenso, Magri, Laizet, Handl, Revell"
-    given-names: "Dania, Archie, Andrew, Aan, Mohammed, Gabriel, Luca, Sylvain, Julia, Alistair"
-
 title: "AIRTUKT"
 version: 1.0.0
-date-released: 2026-09-28
-url: "https://github.com/cfdemons/AIRTUKT/"
+date-released: 2026-09-01
+url: "https://github.com/cfdemons/AIRTUKT"
+authors:
+  - family-names: "Ahmed"
+    given-names: "Dania"
+  - family-names: "Dobson"
+    given-names: "Archie"
+  - family-names: "Mole"
+    given-names: "Andrew"
+  - family-names: "Yudianto"
+    given-names: "Aan"
+  - family-names: "Sardar"
+    given-names: "Mohammed"
+  - family-names: "Colenso"
+    given-names: "Gabriel"
+  - family-names: "Magri"
+    given-names: "Luca"
+  - family-names: "Laizet"
+    given-names: "Sylvain"
+  - family-names: "Handl"
+    given-names: "Julia"
+  - family-names: "Revell"
+    given-names: "Alistair"
+preferred-citation:
+  type: generic
+  title: "AIRTUKT"
+  authors:
+    - family-names: "Ahmed"
+      given-names: "Dania"
+    - family-names: "Dobson"
+      given-names: "Archie"
+    - family-names: "Mole"
+      given-names: "Andrew"
+    - family-names: "Yudianto"
+      given-names: "Aan"
+    - family-names: "Sardar"
+      given-names: "Mohammed"
+    - family-names: "Colenso"
+      given-names: "Gabriel"
+    - family-names: "Magri"
+      given-names: "Luca"
+    - family-names: "Laizet"
+      given-names: "Sylvain"
+    - family-names: "Handl"
+      given-names: "Julia"
+    - family-names: "Revell"
+      given-names: "Alistair"
+  year: 2026
+  month: 9
+  institution:
+    name: "University of Manchester"
+  url: "https://github.com/cfdemons/AIRTUKT"
+  version: "1.0.0"
+
