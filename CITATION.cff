@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+authors:
+  - family-names: "Ahmed, Dobson, Mole, Yudianto, Sardar, Colenso, Magri, Laizet, Handl, Revell"
+    given-names: "Dania, Archie, Andrew, Aan, Mohammed, Gabriel, Luca, Sylvain, Julia, Alistair"
+
+title: "AIRTUKT"
+version: 1.0.0
+date-released: 2026-09-28
+url: "https://github.com/cfdemons/AIRTUKT/"
